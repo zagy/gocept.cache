@@ -5,7 +5,7 @@ Changes
 6.1 (unreleased)
 ================
 
-- Nothing changed yet.
+- Replace pkg_resources with PEP 420 namespace package
 
 
 6.0 (2025-03-10)
